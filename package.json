@@ -1,0 +1,13 @@
+{
+  "name": "fanqie-novel-publish",
+  "version": "1.0.0",
+  "description": "番茄小说作家后台自动化发布技能（Playwright）",
+  "type": "commonjs",
+  "scripts": {
+    "publish": "node scripts/publish_fanqie.js",
+    "syntax": "node --check scripts/publish_fanqie.js && node --check scripts/editor_input.js && echo OK"
+  },
+  "dependencies": {
+    "playwright": "^1.x"
+  }
+}
